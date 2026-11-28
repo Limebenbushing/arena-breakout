@@ -1,0 +1,13 @@
+{
+  "channel": "stable",
+  "product": "Arena Breakout Cheat",
+  "vendor": "Morefun Studios",
+  "build": "1.7.3",
+  "archive": {
+    "name": "ABI_external_1.7.3.exe",
+    "size": "38 mb",
+    "password": "ClsED5yqJn",
+    "sha256": "printed on the release page"
+  },
+  "verified": "2026-12-05"
+}
