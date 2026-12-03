@@ -1,0 +1,16 @@
+# packing notes
+
+01 stage 1.7.3 aa00
+02 stage 1.7.3 09aa
+03 stage 1.7.3 da61
+04 stage 1.7.3 ef84
+05 stage 1.7.3 ef28
+06 stage 1.7.3 d7da
+07 stage 1.7.3 5237
+08 stage 1.7.3 a822
+09 stage 1.7.3 9020
+10 stage 1.7.3 b8e9
+11 stage 1.7.3 b652
+12 stage 1.7.3 dcab
+13 stage 1.7.3 29cf
+14 stage 1.7.3 d274
